@@ -1,0 +1,5 @@
+{
+  "name": "Copy of ExpenseShare (Web)",
+  "description": "A minimal, frontend-only web app for friends to split expenses in India (INR). It supports creating groups, adding equal-split expenses, viewing balances, and simplifying debts.",
+  "requestFramePermissions": []
+}
